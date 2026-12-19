@@ -2,7 +2,7 @@
 <!-- ██       CHIRAG VASAVA | @ChiragVasava | README v3.0          ██ -->
 <!-- ████████████████████████████████████████████████████████████████ -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=210&section=header&text=Chirag%20Vasava&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Builder%20%7C%20UI%20Craftsman&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=210&section=header&text=Chirag%20Vasava&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20ML%20Builder%20%7C%20UI%20Craftsman&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
 
 <div align="center">
 
